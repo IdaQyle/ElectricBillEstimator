@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.individualassignment">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Bill Estimator"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BillEstimator">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="Bill Estimator">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="true"
+            android:label="Bill History"/>
+
+        <activity
+            android:name=".ViewBillActivity"
+            android:exported="true"
+            android:label="View Record"/>
+
+        <activity
+            android:name=".UpdateBillActivity"
+            android:exported="true"
+            android:label="Update Record"/>
+
+        <activity
+            android:name=".AboutActivity"
+            android:exported="true"
+            android:label="About"/>
+
+    </application>
+</manifest>
